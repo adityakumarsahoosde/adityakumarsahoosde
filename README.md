@@ -1,4 +1,4 @@
-# 💫 Hi 👋, I'm Imran Aditya
+# 💫 Hi 👋, I'm Aditya
 **Full Stack Developer ||Python || C || MySql || HTML5 || CSS3 || JAVASCRIPT || BOOTSTRAP || Django ||**
 
 Email Me 👉 ✉️ **adityakumarsahoo4444@gmail.com** For Collaboration/Project or Anything Else. 😊😊
